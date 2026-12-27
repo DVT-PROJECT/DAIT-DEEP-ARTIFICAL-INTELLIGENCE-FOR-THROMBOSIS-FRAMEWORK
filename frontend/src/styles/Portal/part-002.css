@@ -1,0 +1,92 @@
+
+
+.portal-logo-frame:hover {
+  box-shadow:
+    0 12px 32px rgba(16, 54, 91, 0.24),
+    0 0 24px rgba(64, 151, 218, 0.62);
+  transform: translateY(-3px) scale(1.035);
+}
+
+.portal-logo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.portal-content {
+  width: 100%;
+  max-width: 560px;
+  text-align: left;
+}
+
+.portal-eyebrow {
+  color: #38536b;
+  font-size: 0.78rem;
+  font-weight: 850;
+  letter-spacing: 0.15em;
+}
+
+.portal-title {
+  margin-top: 12px !important;
+  color: #123b62;
+  font-size: clamp(2.15rem, 3.2vw, 2.8rem) !important;
+  font-weight: 760 !important;
+  line-height: 1.04 !important;
+}
+
+.portal-title span { color: #1768ad; }
+
+.portal-description {
+  max-width: 540px;
+  margin-top: 20px !important;
+  color: #38536b;
+  font-size: 1rem !important;
+  line-height: 1.7 !important;
+}
+
+.portal-actions {
+  align-items: flex-start;
+  margin-top: 22px;
+}
+
+.portal-actions .MuiButton-root {
+  min-height: 38px;
+  border-radius: 6px;
+  font-weight: 800;
+  transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.portal-actions .MuiSvgIcon-root {
+  transition: filter 180ms ease, transform 180ms ease;
+}
+
+.portal-actions .MuiButton-root:hover .MuiSvgIcon-root {
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.75));
+  transform: scale(1.12);
+}
+
+.portal-login-button.MuiButton-contained {
+  min-width: 112px;
+  color: #ffffff;
+  background: #1768ad;
+  box-shadow: 0 4px 12px rgba(18, 74, 124, 0.22);
+}
+
+.portal-login-button.MuiButton-contained:hover {
+  background: #10558f;
+  box-shadow: 0 7px 18px rgba(18, 74, 124, 0.4), 0 0 12px rgba(45, 136, 204, 0.32);
+  transform: translateY(-2px);
+}
+
+.portal-actions .MuiButton-root:focus-visible {
+  outline: 3px solid rgba(23, 104, 173, 0.42);
+  outline-offset: 3px;
+}
+
+.portal-signup-button.MuiButton-outlined {
+  min-width: 150px;
+  color: #173c5c;
+  border-color: rgba(23, 60, 92, 0.48);
+  background: rgba(255, 255, 255, 0.9);
+}

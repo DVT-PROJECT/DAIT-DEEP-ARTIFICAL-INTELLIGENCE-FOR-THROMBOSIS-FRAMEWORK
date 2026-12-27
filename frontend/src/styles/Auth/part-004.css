@@ -1,0 +1,92 @@
+
+.auth-card input:-webkit-autofill,
+.auth-card input:-webkit-autofill:hover,
+.auth-card input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #111827;
+  box-shadow: 0 0 0 100px #f7fbff inset;
+  transition: background-color 9999s ease-out;
+}
+
+/* ===== BUTTONS ===== */
+.auth-card .MuiButton-root {
+  min-height: 44px;
+  width: 100%;
+  font-weight: 800;
+  text-transform: none;
+  border-radius: 7px;
+}
+
+.auth-card .MuiButton-contained {
+  color: #ffffff;
+  border: 1px solid #1174ad;
+  background: linear-gradient(135deg, #1685c4, #0d5f99);
+  box-shadow: 0 5px 15px rgba(17, 91, 137, 0.22);
+  font-size: 0.98rem;
+  padding: 9px 22px;
+  transition: all 0.3s ease;
+}
+
+.auth-card .MuiButton-contained:hover {
+  background: linear-gradient(135deg, #2495d2, #0b6ba8);
+  box-shadow: 0 7px 19px rgba(17, 91, 137, 0.28);
+  transform: translateY(-1px);
+}
+
+.auth-card .MuiButton-contained:focus-visible {
+  outline: 3px solid rgba(22, 133, 196, 0.4);
+  outline-offset: 3px;
+}
+
+.auth-card .MuiButton-outlined {
+  color: #1e5278;
+  border: 1.5px solid #91b3c9;
+  background: rgba(255, 255, 255, 0.42);
+}
+
+.auth-card .MuiButton-outlined:hover {
+  color: #104c77;
+  border-color: #1685c4;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.auth-card .MuiButton.Mui-disabled {
+  color: #688397;
+  border-color: #c5d5e0;
+  background: rgba(226, 237, 245, 0.8);
+}
+
+/* Links */
+.auth-card a {
+  color: #126da5;
+  font-weight: 500;
+}
+
+.auth-card a:hover {
+  color: #084d79;
+}
+
+/* ===== PIN BOX ===== */
+.pin-box {
+  background: rgba(255, 255, 255, 0.7);
+  color: #173a56;
+  border: 1px solid #b8cbd9;
+  border-radius: 12px;
+  padding: 22px 18px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(31, 48, 58, 0.08);
+}
+
+.pin-box .pin-label {
+  color: #526d82;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.pin-box .pin-code {
+  font-size: 2.8rem;
+  font-weight: 900;
+  font-family: 'Roboto Mono', 'Courier New', monospace;
+  letter-spacing: 0.35em;
+  color: #126da5;
+  margin: 0.15em 0;
+}

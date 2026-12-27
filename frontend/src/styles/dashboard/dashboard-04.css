@@ -1,0 +1,88 @@
+
+.folder-picker-dialog .local-file-browser::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.folder-picker-dialog .local-file-row {
+  background: #ffffff !important;
+  color: #111827 !important;
+  border-bottom: 1px solid #edf2f4;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.folder-picker-dialog .local-file-row:hover {
+  background: #f7fafb !important;
+}
+
+.folder-picker-dialog .local-file-row:has(.MuiButton-root) {
+  background: #f5f9fb !important;
+  border-left: 3px solid #087e8b;
+  min-height: 48px;
+}
+
+.folder-picker-dialog .MuiPagination-root,
+.folder-picker-dialog .MuiPagination-ul {
+  max-width: 100%;
+  flex-wrap: wrap;
+  overflow-x: hidden;
+}
+
+.folder-picker-dialog .local-file-row:has(.MuiButton-root) .MuiButton-root {
+  color: #075e68 !important;
+  font-weight: 800 !important;
+  justify-content: flex-start;
+  min-height: 48px;
+  height: 48px;
+  max-width: calc(100% - 48px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  animation: dashboardFadeIn 320ms ease-out;
+}
+
+.dashboard-hero { padding: 4px 2px 2px; }
+
+.dashboard-hero .MuiTypography-root { color: #1d2a33 !important; }
+
+.dashboard-hero .MuiTypography-body1,
+.dashboard-hero .MuiTypography-body2 {
+  color: #52636f !important;
+  font-weight: 650;
+}
+
+.dashboard-tabs {
+  border: 1px solid #d7dfe3;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.dashboard-tabs:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.dashboard-surface {
+  border: 1px solid #d7dfe3;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: var(--shadow);
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.dashboard-surface:hover {
+  transform: none;
+  border-color: #c3cfd5;
+  box-shadow: 0 3px 10px rgba(31, 48, 58, 0.07);
+}
+
+.dashboard-root .MuiTypography-root { color: #1d2a33; }
+
+.dashboard-root .MuiTypography-colorTextSecondary,
+.dashboard-root .MuiFormHelperText-root,
+.dashboard-root .MuiInputLabel-root { color: #586873 !important; }
+
+.dashboard-root .MuiInputBase-input { color: #1d2a33; }

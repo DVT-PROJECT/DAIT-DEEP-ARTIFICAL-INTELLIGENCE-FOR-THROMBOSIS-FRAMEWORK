@@ -1,0 +1,19 @@
+
+
+h2 {
+  font-size: 26px;
+  color: var(--text-h);
+}
+
+/* Accent Elements */
+.counter {
+  background: var(--accent-bg);
+  border: 2px solid rgba(103, 232, 249, 0.3);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.counter:hover {
+  border-color: var(--accent);
+  box-shadow: var(--glow);
+}

@@ -1,0 +1,53 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+release/
+out/
+coverage/
+
+# Vite
+.vite/
+
+# Logs
+*.log
+*.tmp
+*.bak
+
+# IDE and OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Archives and local backups
+ZIP/
+*.zip
+*.7z
+*.rar
+
+# Experiment outputs
+wandb/
+tensorboard/
+backend/dait.db

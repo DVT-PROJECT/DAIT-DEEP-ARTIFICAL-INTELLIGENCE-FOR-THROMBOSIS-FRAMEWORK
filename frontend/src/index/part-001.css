@@ -1,0 +1,94 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f0f2f3;
+  background: #171a1e;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --dait-bg: #171a1e;
+  --dait-card: #22262b;
+  --dait-card-raised: #2a2f34;
+  --dait-border: #383d42;
+  --dait-text: #f0f2f3;
+  --dait-muted: #b4bcc2;
+  --dait-accent: #c83e4d;
+  --dait-success: #55a77b;
+  --dait-warning: #d7a247;
+  --dait-danger: #e15a67;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+body .MuiInputBase-root:not(.MuiInputBase-multiline) {
+  min-height: 44px;
+}
+
+.desktop-titlebar {
+  align-items: center;
+  background: #101215;
+  color: #e5e8ea;
+  display: flex;
+  font: 600 12px/32px system-ui, sans-serif;
+  height: 32px;
+  justify-content: space-between;
+  padding-left: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 1301;
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+.desktop-window-controls {
+  display: flex;
+  height: 32px;
+  -webkit-app-region: no-drag;
+}
+
+.desktop-window-controls button {
+  background: transparent;
+  border: 0;
+  color: #e0f2fe;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 32px;
+  width: 46px;
+}
+
+.desktop-window-controls button:hover {
+  background: #555b61;
+}
+
+.desktop-window-controls .desktop-close-button:hover {
+  background: #c62828;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+#root {
+  overflow-x: clip;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+}

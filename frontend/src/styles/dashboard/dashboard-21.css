@@ -1,0 +1,87 @@
+
+.dashboard-root .dashboard-action-btn.MuiButton-contained {
+  color: #ffffff !important;
+  background: #087e8b !important;
+}
+
+.dashboard-root .dashboard-action-btn.MuiButton-contained:hover {
+  background: #075e68 !important;
+}
+
+.dashboard-root .dashboard-action-btn.MuiButton-outlined {
+  color: #1e5278 !important;
+  border-color: #91b3c9 !important;
+  background: #ffffff !important;
+}
+
+.dashboard-root .dashboard-action-btn.MuiButton-outlined:hover {
+  color: #104c77 !important;
+  border-color: #1685c4 !important;
+  background: #f3f8fb !important;
+}
+
+.MuiDialog-root .MuiDialog-paper {
+  color: #111827 !important;
+  background: #ffffff !important;
+  background-image: none !important;
+  border: 1px solid #d7e1e8;
+}
+
+.MuiDialog-root .MuiDialogTitle-root,
+.MuiDialog-root .MuiDialogContent-root,
+.MuiDialog-root .MuiDialogContentText-root,
+.MuiDialog-root .MuiDialogActions-root,
+.MuiDialog-root .MuiTypography-root,
+.MuiDialog-root .MuiIconButton-root {
+  color: #111827 !important;
+}
+
+.MuiDialog-root .MuiInputBase-root,
+.MuiDialog-root .MuiOutlinedInput-input,
+.MuiDialog-root .MuiSelect-select {
+  color: #111827 !important;
+  background-color: #ffffff !important;
+  -webkit-text-fill-color: #111827 !important;
+}
+
+.MuiDialog-root .MuiInputLabel-root,
+.MuiDialog-root .MuiFormHelperText-root {
+  color: #475569 !important;
+}
+
+.MuiDialog-root .MuiButton-text {
+  color: #111827 !important;
+}
+
+.MuiPopover-root .MuiPaper-root {
+  color: #111827 !important;
+  background: #ffffff !important;
+}
+
+.MuiPopover-root .MuiMenuItem-root {
+  color: #111827 !important;
+}
+
+.dashboard-root .dashboard-delete-action-btn.MuiButton-outlined {
+  color: #b42318 !important;
+  border-color: #b42318 !important;
+  background: #ffffff !important;
+}
+
+.dashboard-root .dashboard-delete-action-btn.MuiButton-outlined:hover {
+  color: #111827 !important;
+  border-color: #912018 !important;
+  background: #fff5f5 !important;
+}
+
+.dashboard-root .dashboard-delete-action-btn.MuiButton-outlined.Mui-disabled {
+  color: rgba(180, 35, 24, 0.5) !important;
+  border-color: rgba(180, 35, 24, 0.3) !important;
+  background: #ffffff !important;
+}
+
+.patient-details-panel .patient-form-heading,
+.patient-details-panel .patient-form-title-group {
+  display: flex;
+  align-items: center;
+}

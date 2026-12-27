@@ -1,0 +1,85 @@
+:root {
+  /* Production gray dashboard theme */
+  --bg: #0f172a;
+  --surface: #111827;
+  --surface2: #1f2937;
+  --border: rgba(148, 163, 184, 0.18);
+  --border-hover: rgba(203, 213, 225, 0.42);
+  
+  --text: #cbd5e1;
+  --text-h: #f8fafc;
+  --text-muted: #94a3b8;
+  
+  --accent: #e2e8f0;
+  --accent2: #94a3b8;
+  --accent-hover: #f8fafc;
+  --accent-bg: rgba(148, 163, 184, 0.12);
+  --glow: 0 0 15px rgba(148, 163, 184, 0.32);
+  
+  --shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.6);
+  --glow-shadow: 0 0 25px rgba(148, 163, 184, 0.22);
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 18px/145% var(--sans);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ====================== SUBTLE TECH GRID ====================== */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(103, 232, 249, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(103, 232, 249, 0.07) 1px, transparent 1px);
+  background-size: 65px 65px;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.85;
+}
+
+/* ====================== DASHBOARD & HERO ====================== */
+.dashboard-root {
+  animation: dashboardFadeIn 420ms ease-out;
+}
+
+.dashboard-hero {
+  padding: 4px 2px 2px;
+  position: relative;
+}
+
+.dashboard-surface {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  transition: all 220ms cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: var(--shadow);
+}
+
+.dashboard-surface:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--glow-shadow), var(--shadow);
+  border-color: var(--border-hover);
+  background: var(--surface2);
+}
+
+.dashboard-tabs {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(15, 31, 56, 0.6);
+  backdrop-filter: blur(12px);
+}
+
+/* Accent Underline */
+.dashboard-section-title {
+  position: relative;
+  color: var(--text-h);
+}

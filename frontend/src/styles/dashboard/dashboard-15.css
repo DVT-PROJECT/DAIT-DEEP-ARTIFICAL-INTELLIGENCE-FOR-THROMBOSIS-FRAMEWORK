@@ -1,0 +1,89 @@
+
+.anatomy-disclaimer,
+.anatomy-finding-block {
+  border-color: #c34855;
+  background: rgba(189, 57, 72, 0.08);
+}
+.anatomy-pathway-marker,
+.anatomy-zone-number { background: #191c20; color: #f0f2f3; }
+.anatomy-pathway-connector { background: #5a6167; }
+.anatomy-finding-block .MuiTypography-overline { color: #ef7d87; }
+.dashboard-history-table .MuiTableBody-root .MuiTableRow-root:hover { background: rgba(225, 90, 103, 0.07); }
+
+.dashboard-root .MuiInputLabel-root {
+  max-width: calc(100% - 20px);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.patient-name-field .MuiFormHelperText-root {
+  min-height: 0;
+  line-height: 1.15;
+}
+
+.anatomy-reference {
+  animation: anatomyContentIn 420ms ease-out both;
+}
+
+.anatomy-reference-image {
+  max-height: min(58vh, 620px);
+  margin-top: 22px;
+  object-fit: contain;
+  object-position: center;
+  background: #ffffff;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.2);
+}
+
+.anatomy-segment-selector {
+  margin-top: 22px;
+}
+
+.anatomy-segment-selector .MuiButton-root {
+  min-height: 38px;
+  border-color: #59636b;
+  color: #e5e9ec;
+}
+
+.anatomy-segment-selector .MuiButton-contained {
+  border-color: var(--zone-color, #d14b59);
+  background: var(--zone-color, #bd3948);
+  color: #101215;
+}
+
+.anatomy-viewer {
+  position: relative;
+  width: 100%;
+  height: clamp(300px, 44vw, 510px);
+  margin-top: 14px;
+  overflow: hidden;
+  border: 1px solid #424950;
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 50% 44%, rgba(74, 107, 132, 0.2), transparent 55%),
+    linear-gradient(145deg, #1a2026, #111519);
+}
+
+.anatomy-viewer canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+.anatomy-viewer-hint,
+.anatomy-viewer-key {
+  position: absolute;
+  z-index: 1;
+  color: #d0d8de;
+  font-size: 0.75rem;
+  pointer-events: none;
+}
+
+.anatomy-viewer-hint {
+  top: 12px;
+  right: 14px;
+  padding: 6px 9px;
+  border: 1px solid rgba(182, 197, 208, 0.2);
+  border-radius: 999px;
+  background: rgba(12, 16, 20, 0.75);
+}

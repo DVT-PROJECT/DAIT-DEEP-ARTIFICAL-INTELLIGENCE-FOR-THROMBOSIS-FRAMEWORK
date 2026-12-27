@@ -1,0 +1,86 @@
+
+.patient-details-panel .patient-form-heading {
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.patient-details-panel .patient-form-title-group {
+  gap: 8px;
+}
+
+.patient-details-panel .patient-form-title-group > svg {
+  width: 21px;
+  height: 21px;
+  color: #0c8b80;
+}
+
+.patient-details-panel .patient-form-title {
+  margin: 0;
+  color: #182b36;
+  font-size: 1.15rem;
+  font-weight: 850;
+  line-height: 1.3;
+}
+
+.patient-details-panel .patient-form-title::after {
+  display: none;
+}
+
+.patient-details-panel .required-field-indicator {
+  color: #b94a48;
+}
+
+.patient-details-panel .patient-form-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #53666e;
+  background: #edf5f4;
+  white-space: nowrap;
+}
+
+.patient-details-panel .patient-form-step svg {
+  width: 15px;
+  height: 15px;
+  color: #16877e;
+}
+
+.patient-details-panel .patient-form-step .MuiTypography-root {
+  color: #53666e;
+  font-size: 0.7rem;
+}
+
+.patient-details-panel .patient-form-subtitle {
+  margin-top: 3px;
+  color: #65747d;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.patient-details-panel .patient-form-divider {
+  margin: 12px 0 16px;
+  border-bottom: 1px solid #e3e8eb;
+}
+
+.dashboard-root .patient-details-panel .MuiOutlinedInput-root {
+  background: #ffffff !important;
+}
+
+.dashboard-root .patient-details-panel .MuiOutlinedInput-notchedOutline {
+  border-color: #d3dce1;
+}
+
+.dashboard-root .patient-details-panel .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #99aab3;
+}
+
+.patient-details-panel .MuiInputAdornment-root {
+  color: #7d8b93;
+}
+
+.patient-details-panel .MuiInputAdornment-root svg {
+  width: 17px;
+  height: 17px;
+}

@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "dataset": "/media/parrot/HardDisk/DATA/test(csv)",
+  "label_source": "case folder label applied to all frames in each case",
+  "training_cases": 406,
+  "validation_cases": 86,
+  "test_cases": 86,
+  "training_frames": 4872,
+  "validation_frames": 1032,
+  "test_frames": 1032,
+  "max_frames_per_case": 12,
+  "epochs_completed": 6,
+  "baseline_validation_case_metrics": {
+    "binary_crossentropy": 1.3575867414474487,
+    "accuracy": 0.7209302325581395,
+    "sensitivity": 0.25,
+    "specificity": 0.7439024390243902,
+    "balanced_accuracy": 0.4969512195121951
+  },
+  "baseline_frame_metrics": {
+    "binary_crossentropy": 0.9180015325546265,
+    "accuracy": 0.8459302325581395,
+    "sensitivity": 0.1875,
+    "specificity": 0.8780487804878049,
+    "balanced_accuracy": 0.5327743902439024
+  },
+  "candidate_frame_metrics": {
+    "binary_crossentropy": 0.9072808027267456,
+    "accuracy": 0.8439922480620154,
+    "sensitivity": 0.1875,
+    "specificity": 0.8760162601626016,
+    "balanced_accuracy": 0.5317581300813008
+  },
+  "baseline_case_metrics": {
+    "binary_crossentropy": 1.3818598985671997,
+    "accuracy": 0.7209302325581395,
+    "sensitivity": 0.5,
+    "specificity": 0.7317073170731707,
+    "balanced_accuracy": 0.6158536585365854
+  },
+  "candidate_case_metrics": {
+    "binary_crossentropy": 1.3803259134292603,
+    "accuracy": 0.7209302325581395,
+    "sensitivity": 0.5,
+    "specificity": 0.7317073170731707,
+    "balanced_accuracy": 0.6158536585365854
+  },
+  "candidate_accuracy_by_epoch": [
+    0.8074712753295898,
+    0.8033661842346191,
+    0.8064450025558472,
+    0.806034505367279,
+    0.8058292269706726,
+    0.805213451385498
+  ],
+  "validation_accuracy_by_epoch": [
+    0.8527131676673889,
+    0.8527131676673889,
+    0.8517441749572754,
+    0.8507751822471619,
+    0.8507751822471619,
+    0.8507751822471619
+  ],
+  "active_model_changed": false,
+  "activation": "manual review and clinical validation required"
+}

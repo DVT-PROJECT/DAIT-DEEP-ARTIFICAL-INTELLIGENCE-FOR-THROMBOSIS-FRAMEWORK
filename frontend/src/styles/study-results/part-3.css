@@ -1,0 +1,82 @@
+.study-video-card .MuiChip-deleteIcon:hover {
+  color: #000000;
+}
+
+.patient-details-card {
+  width: min(100%, 340px);
+  flex: 0 0 min(100%, 340px);
+  align-self: stretch;
+}
+
+.results-overview .status-badge-danger {
+  color: #b42318 !important;
+}
+
+.results-overview .status-badge-success {
+  color: #175cd3 !important;
+}
+
+.results-overview .status-badge-danger .MuiChip-label {
+  color: #b42318 !important;
+}
+
+.results-overview .status-badge-success .MuiChip-label {
+  color: #175cd3 !important;
+}
+
+.study-results-page .status-badge-danger .MuiChip-label {
+  color: #b42318 !important;
+}
+
+.study-results-page .status-badge-success .MuiChip-label {
+  color: #175cd3 !important;
+}
+
+.status-badge-danger,
+.status-badge-success {
+  font-weight: 800 !important;
+  border-radius: 6px !important;
+}
+
+.status-badge-danger {
+  color: #9f2938 !important;
+  border: 1px solid rgba(189, 67, 81, 0.32);
+  background: #fff0f1 !important;
+}
+
+.status-badge-success {
+  color: #175cd3 !important;
+  border: 1px solid rgba(23, 92, 211, 0.28);
+  background: #eff6ff !important;
+}
+
+.status-badge-success .MuiChip-label {
+  color: #175cd3 !important;
+}
+
+.study-results-page .MuiButton {
+  min-height: 44px;
+  font-weight: 800;
+}
+
+.study-results-page .MuiButton-outlined {
+  color: #111827;
+  border: 1.5px solid #b9c5cc;
+  background: #ffffff;
+}
+
+.study-results-page .MuiButton-outlined:hover {
+  color: #ffffff;
+  border-color: #111827;
+  background: #111827;
+}
+
+.study-results-page .MuiButton-contained {
+  color: #111827;
+  background: #dbeafe;
+}
+
+.study-results-page .MuiButton-contained:hover {
+  color: #ffffff;
+  background: #111827;
+}

@@ -1,0 +1,90 @@
+
+
+.auth-signup-form {
+  gap: 8px !important;
+}
+
+.auth-signup-form .MuiFormHelperText-root {
+  min-height: 0;
+  margin-top: 2px;
+  line-height: 1.25;
+}
+
+.auth-signup-form .MuiLinearProgress-root {
+  height: 7px;
+  border-radius: 999px;
+  background-color: rgba(27, 105, 161, 0.14);
+}
+
+.auth-signup-form .MuiLinearProgress-bar {
+  border-radius: inherit;
+  background: #1685c4;
+}
+
+.auth-card-signup .auth-signup-form .MuiButton-root {
+  min-height: 42px;
+}
+
+.auth-page-signup { align-items: center; }
+
+.auth-signup-form .MuiButton-contained {
+  border-radius: 10px;
+  letter-spacing: 0.01em;
+}
+
+.auth-card .MuiButton-contained.auth-form-ready {
+  color: #ffffff;
+  background: linear-gradient(135deg, #1685c4, #0d5f99);
+  box-shadow: 0 5px 16px rgba(22, 133, 196, 0.22);
+}
+
+.auth-card .MuiButton-contained.auth-form-ready:hover {
+  background: linear-gradient(135deg, #2495d2, #0b6ba8);
+  box-shadow: 0 7px 20px rgba(22, 133, 196, 0.3);
+}
+
+.auth-card .MuiButton-contained.auth-form-ready:focus-visible {
+  outline: 3px solid rgba(68, 166, 222, 0.48);
+  outline-offset: 2px;
+}
+
+.auth-required-hint {
+  margin: 3px 14px 0 !important;
+  color: #c33b4c;
+  line-height: 1.4;
+}
+
+.auth-signup-form > .MuiTypography-body2 {
+  text-align: center;
+}
+
+.auth-subtitle {
+  margin-top: 6px;
+  color: #334155;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.auth-card .auth-subtitle,
+.auth-card .MuiTypography-colorTextSecondary,
+.auth-card .MuiFormHelperText-root {
+  color: #334155 !important;
+}
+
+.auth-card .auth-footer {
+  color: #111827 !important;
+}
+
+.auth-card .MuiLink-root {
+  color: #111827;
+}
+
+.auth-card .MuiLink-root:hover {
+  color: #0d5f99;
+}
+
+.auth-login-form {
+  gap: 12px !important;
+}
+
+/* ===== FORM FIELDS (MUI) ===== */

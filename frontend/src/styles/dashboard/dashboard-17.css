@@ -1,0 +1,86 @@
+
+@media (max-width: 899.98px) {
+  .anatomy-zone-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+.anatomy-zone:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
+}
+
+.anatomy-patterns {
+  overflow: hidden;
+  border: 1px solid #424950;
+  border-radius: 10px;
+  background: rgba(12, 15, 18, 0.24);
+}
+
+.anatomy-patterns summary {
+  position: relative;
+  padding: 13px 42px 13px 14px;
+  color: #f0f2f3;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 750;
+  list-style: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.anatomy-patterns summary::-webkit-details-marker { display: none; }
+
+.anatomy-patterns summary::after {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  color: #ef7d87;
+  content: '+';
+  font-size: 1.25rem;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.anatomy-patterns[open] summary::after { content: '-'; }
+
+.anatomy-patterns summary:hover,
+.anatomy-patterns summary:focus-visible {
+  color: #ffffff;
+  background: rgba(189, 57, 72, 0.1);
+}
+
+.anatomy-patterns summary:focus-visible {
+  outline: 2px solid #ef7d87;
+  outline-offset: -3px;
+}
+
+.anatomy-pattern-content {
+  display: grid;
+  gap: 10px;
+  padding: 0 12px 12px;
+  animation: anatomyContentIn 220ms ease-out both;
+}
+
+.anatomy-pattern-content .anatomy-finding-block {
+  margin-top: 0;
+  border-left-width: 3px;
+  border-radius: 0 8px 8px 0;
+}
+
+.anatomy-viewer {
+  height: auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  background: #191c20;
+}
+
+.anatomy-diagram-wrap {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.anatomy-diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+}

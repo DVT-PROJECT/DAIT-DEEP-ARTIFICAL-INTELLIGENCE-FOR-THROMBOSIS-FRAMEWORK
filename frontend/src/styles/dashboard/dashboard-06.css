@@ -1,0 +1,90 @@
+
+.patient-details-panel .MuiInputBase-input.Mui-disabled {
+  color: #111827 !important;
+  -webkit-text-fill-color: #111827 !important;
+  opacity: 1 !important;
+}
+
+.patient-details-panel .MuiSelect-icon,
+.patient-details-panel .MuiNativeSelect-icon {
+  color: #111827 !important;
+}
+
+.patient-details-panel .dashboard-action-btn {
+  min-height: 36px;
+  padding: 6px 16px;
+  font-size: 0.8rem;
+}
+
+.patient-details-panel .MuiNativeSelect-select {
+  color-scheme: only light !important;
+}
+
+.patient-details-panel .MuiNativeSelect-select option {
+  color: #111827 !important;
+  background-color: #ffffff !important;
+}
+
+.patient-details-panel .patient-gender-field .MuiNativeSelect-select:invalid {
+  color: #71818b !important;
+  -webkit-text-fill-color: #71818b !important;
+}
+
+.patient-details-panel .patient-gender-field .MuiNativeSelect-select {
+  padding-right: 34px;
+}
+
+.patient-details-panel .patient-measurement-unit .MuiNativeSelect-select {
+  padding-right: 30px;
+  font-size: 0.78rem;
+}
+
+.analytics-chart-canvas {
+  overflow: hidden !important;
+  padding: 10px;
+  border: 1px solid #c8d1d6;
+  border-radius: 8px;
+  background: #f7f9fa;
+}
+
+.analytics-chart-canvas .recharts-wrapper:focus:not(:focus-visible),
+.analytics-chart-canvas .recharts-surface:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.analytics-chart-canvas .recharts-wrapper:focus-visible,
+.analytics-chart-canvas .recharts-surface:focus-visible {
+  outline: 2px solid #087e8b;
+  outline-offset: 2px;
+}
+
+.analytics-chart-canvas .recharts-legend-item-text {
+  color: #1d2a33 !important;
+}
+
+.analytics-chart-canvas .recharts-cartesian-axis-tick-value,
+.analytics-chart-canvas .recharts-brush-texts text {
+  fill: #111827 !important;
+  opacity: 1 !important;
+  font-weight: 600;
+}
+
+.dashboard-action-btn {
+  min-height: 44px !important;
+  border-radius: 7px;
+  font-weight: 750 !important;
+  white-space: nowrap;
+}
+
+.dashboard-action-btn.MuiButton-contained {
+  color: #ffffff !important;
+  background: #087e8b !important;
+}
+
+.dashboard-action-btn.MuiButton-contained:hover { background: #075e68 !important; }
+
+.dashboard-action-btn.MuiButton-outlined {
+  color: #34444e !important;
+  border-color: #b9c5cc !important;
+  background: #ffffff !important;
+}

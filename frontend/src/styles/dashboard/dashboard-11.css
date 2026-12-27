@@ -1,0 +1,85 @@
+
+.anatomy-pathway-connector {
+  position: absolute;
+  z-index: -1;
+  top: 20px;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background: #c5d0d5;
+}
+
+.anatomy-zone { border-top: 3px solid #64748b; }
+
+.anatomy-zone-number {
+  width: 38px;
+  height: 38px;
+  color: var(--zone-color);
+  background: #f7f9fa;
+}
+
+.anatomy-finding-block {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-left: 2px solid #9aabb3;
+  background: #f6f8f9;
+}
+
+.anatomy-finding-block .MuiTypography-overline {
+  color: #087e8b;
+  font-size: 0.66rem;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.dashboard-history-table .MuiTableRow-root { transition: background-color 140ms ease; }
+
+.dashboard-history-table .MuiTableBody-root .MuiTableRow-root:hover {
+  background: rgba(8, 126, 139, 0.045);
+}
+
+.dashboard-history-table-wrap {
+  width: 100%;
+  min-width: 0;
+  max-height: 520px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.dashboard-history-table-wrap::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.dashboard-history-table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+}
+
+.dashboard-history-table .MuiTableCell-root {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0 !important;
+  font-size: 0.78rem;
+}
+
+.dashboard-history-table .MuiCheckbox-root {
+  color: #087e8b !important;
+  opacity: 1;
+  width: 38px;
+  height: 38px;
+  visibility: visible;
+  display: inline-flex;
+}
+
+.dashboard-history-table .MuiCheckbox-root.Mui-checked,
+.dashboard-history-table .MuiCheckbox-root.MuiCheckbox-indeterminate {
+  color: #087e8b !important;
+}

@@ -1,0 +1,81 @@
+
+.status-badge-danger {
+  color: #9f2938 !important;
+  border: 1px solid rgba(189, 67, 81, 0.32);
+  background: #fff0f1 !important;
+}
+
+.status-badge-success {
+  color: #17623f !important;
+  border: 1px solid rgba(37, 131, 90, 0.3);
+  background: #edf8f1 !important;
+}
+
+.video-summary-card {
+  border: 1px solid;
+  border-left-width: 4px;
+  border-radius: 8px;
+}
+
+.video-summary-danger {
+  border-color: rgba(189, 67, 81, 0.35);
+  background: #fff2f3;
+}
+
+.video-summary-success {
+  border-color: rgba(37, 131, 90, 0.35);
+  background: #eff8f2;
+}
+
+.feedback-actions {
+  padding: 10px;
+  border: 1px solid #d7dfe3;
+  border-radius: 8px;
+  background: #f7f9fa;
+}
+
+.feedback-actions .MuiButton-root {
+  min-height: 40px;
+  font-weight: 750;
+}
+
+.anatomy-disclaimer {
+  max-width: 370px;
+  padding: 14px 16px;
+  border-left: 3px solid #087e8b;
+  background: #eff7f7;
+}
+
+.anatomy-pathway {
+  display: flex;
+  align-items: flex-start;
+  margin: 28px 0 16px;
+}
+
+.anatomy-pathway-step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  text-align: center;
+}
+
+.anatomy-pathway-marker,
+.anatomy-zone-number {
+  --zone-color: #087e8b;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid var(--zone-color);
+  border-radius: 50%;
+  background: #ffffff;
+  color: #34444e;
+  font-size: 0.76rem;
+  font-weight: 850;
+}

@@ -1,0 +1,89 @@
+
+.anatomy-svg-kicker {
+  fill: #f0f2f3;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.anatomy-svg-label {
+  fill: #edf0f2;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.anatomy-svg-small,
+.anatomy-svg-caption {
+  fill: #b7c0c6;
+  font-size: 13px;
+}
+
+.anatomy-label-line,
+.anatomy-landmark-line {
+  fill: none;
+  stroke: #9aa3a9;
+  stroke-width: 1.5;
+}
+
+.anatomy-divider {
+  stroke: #4c5359;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 7;
+}
+
+.anatomy-vessel-group {
+  opacity: 0.76;
+  transition: opacity 180ms ease, filter 180ms ease;
+}
+
+.anatomy-vessel-group.is-active {
+  opacity: 1;
+  filter: drop-shadow(0 0 5px rgba(160, 215, 205, 0.55));
+}
+
+.anatomy-vein-path,
+.anatomy-vein-branch {
+  fill: none;
+  stroke: #79b9ad;
+  stroke-width: 13;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.anatomy-vein-branch { stroke-width: 9; }
+.anatomy-superficial-vein { fill: none; stroke: #88a88e; stroke-width: 6; stroke-linecap: round; }
+.anatomy-deep-branch { fill: none; stroke: #83b6a8; stroke-width: 7; stroke-linecap: round; }
+.anatomy-artery-path { fill: none; stroke: #9d5f65; stroke-width: 9; stroke-linecap: round; }
+.anatomy-clot-marker { fill: #df6973; stroke: #f4a0a6; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: anatomyClotPulse 2.8s ease-in-out infinite; }
+.anatomy-flow-dot { fill: #f2d5bd; filter: drop-shadow(0 0 3px rgba(242, 213, 189, 0.6)); }
+.anatomy-flow-dot-delay { fill: #c7e7df; }
+
+.anatomy-probe {
+  fill: #555d63;
+  stroke: #aeb6bc;
+  stroke-width: 1.5;
+}
+
+.anatomy-probe-label {
+  fill: #f3f4f5;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.anatomy-pressure-arrow { fill: none; stroke: #d9dfe2; stroke-width: 2.5; stroke-linecap: round; }
+.anatomy-artery-cross-section { fill: #8c4c55; stroke: #c16b75; stroke-width: 3; }
+.anatomy-vein-compressed { fill: #6b9f95; stroke: #a6d0c5; stroke-width: 3; }
+.anatomy-vein-open { fill: #6b9f95; stroke: #a6d0c5; stroke-width: 3; }
+.anatomy-clot-cross-section { fill: #d95966; stroke: #f2a0a6; stroke-width: 2; }
+.anatomy-cross-label { fill: #eef0f2; font-size: 13px; font-weight: 750; text-anchor: middle; }
+
+.anatomy-compression-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border-top: 1px solid #424950;
+  color: #e7eaec;
+  font-size: 0.84rem;
+}

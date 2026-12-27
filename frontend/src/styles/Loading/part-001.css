@@ -1,0 +1,92 @@
+.loading-intro-page,
+.loading-page {
+  box-sizing: border-box;
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: 100dvh;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow: hidden;
+  color: #f1f4f6;
+  background-color: #111316;
+  background-image:
+    radial-gradient(ellipse at 22% 18%, rgba(235, 238, 240, 0.16), transparent 42%),
+    radial-gradient(ellipse at 78% 14%, rgba(177, 184, 190, 0.12), transparent 48%),
+    radial-gradient(ellipse at 12% 82%, rgba(112, 118, 124, 0.1), transparent 46%),
+    linear-gradient(145deg, #292d32 0%, #191c20 48%, #101215 100%);
+  background-position: center;
+  background-size: cover;
+}
+
+.desktop-app .loading-intro-page,
+.desktop-app .loading-page {
+  height: calc(100dvh - 32px);
+}
+
+@keyframes loadingLogoGlow {
+  from { box-shadow: 0 18px 65px rgba(0, 0, 0, 0.42), 0 0 14px rgba(255, 255, 255, 0.58), 0 0 40px rgba(235, 239, 242, 0.28); }
+  to { box-shadow: 0 18px 65px rgba(0, 0, 0, 0.42), 0 0 22px rgba(255, 255, 255, 0.9), 0 0 64px rgba(235, 239, 242, 0.54); }
+}
+
+.loading-intro-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-image:
+    radial-gradient(ellipse at 22% 18%, rgba(235, 238, 240, 0.17), transparent 42%),
+    radial-gradient(ellipse at 50% 44%, rgba(197, 203, 208, 0.12), transparent 42%),
+    linear-gradient(145deg, #34383d 0%, #202327 50%, #101215 100%);
+  animation: loaderIntroIn 650ms ease-out both;
+}
+
+.loading-artwork {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: none;
+  opacity: 1;
+}
+
+.loading-intro-page::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  content: '';
+  background:
+    radial-gradient(ellipse at 18% 14%, rgba(240, 243, 245, 0.15), transparent 48%),
+    linear-gradient(145deg, rgba(28, 31, 35, 0.12), rgba(10, 12, 14, 0.24));
+}
+
+.loading-intro-page > :not(.loading-artwork) {
+  position: relative;
+  z-index: 2;
+}
+
+.loading-intro-logo {
+  width: 154px;
+  height: 154px;
+  overflow: hidden;
+  border: 1px solid rgba(223, 230, 236, 0.82);
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow:
+    0 18px 65px rgba(0, 0, 0, 0.42),
+    0 0 18px rgba(255, 255, 255, 0.72),
+    0 0 54px rgba(235, 239, 242, 0.42);
+  animation: loadingLogoGlow 2.4s ease-in-out infinite alternate;
+}
+
+.loading-intro-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

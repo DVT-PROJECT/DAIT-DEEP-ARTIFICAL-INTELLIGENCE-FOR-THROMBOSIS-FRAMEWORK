@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAIT</title>
+    <style>
+      html:has(.initial-loading-screen),
+      body:has(.initial-loading-screen) {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="initial-loading-screen" style="width:100%;height:100dvh;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse at 18% 14%,rgba(240,243,245,.16),transparent 48%),radial-gradient(ellipse at 50% 44%,rgba(197,203,208,.12),transparent 42%),linear-gradient(145deg,#34383d 0%,#202327 50%,#101215 100%)">
+        <img src="./dait-splash.png" alt="" width="160" height="160" style="object-fit:contain;filter:drop-shadow(0 0 14px rgba(255,255,255,.85)) drop-shadow(0 0 38px rgba(235,239,242,.55))" />
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

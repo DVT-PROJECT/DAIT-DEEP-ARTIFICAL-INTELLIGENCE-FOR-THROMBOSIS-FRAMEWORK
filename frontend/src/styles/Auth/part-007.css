@@ -1,0 +1,91 @@
+
+
+@media (min-width: 641px) and (max-height: 760px) {
+  .auth-page {
+    padding: 4px 24px;
+  }
+
+  .auth-card {
+    max-width: 500px;
+    padding: 14px 28px;
+  }
+
+  .auth-card-signup {
+    max-width: 410px;
+    padding: 12px 16px;
+  }
+
+  .auth-page-signup { align-items: center; }
+
+  .auth-signup-form {
+    gap: 7px !important;
+  }
+
+  @media (max-height: 620px) {
+    .auth-page-signup { align-items: start; }
+  }
+
+  .auth-signup-form .auth-title {
+    font-size: 1.75rem;
+    margin-bottom: 0;
+  }
+
+  .auth-signup-form .auth-subtitle {
+    font-size: 0.88rem;
+  }
+
+  .auth-signup-form .MuiOutlinedInput-root,
+  .auth-signup-form .MuiSelect-select,
+  .auth-signup-form .MuiButton-root {
+    min-height: 44px;
+  }
+
+  .auth-signup-form .MuiFormHelperText-root {
+    min-height: 0;
+    margin-top: 2px;
+  }
+
+  .auth-signup-form .MuiButton-root {
+    padding-block: 8px;
+  }
+}
+
+@media (max-height: 620px) {
+  .auth-page-signup { align-items: start; }
+
+  .auth-card-signup {
+    margin-block: 4px;
+    padding-block: 8px;
+  }
+
+  .auth-signup-form { gap: 5px !important; }
+}
+
+@media (max-height: 760px) {
+  .auth-page-signup { padding-block: 8px; }
+
+  .auth-page-signup .auth-card-signup { padding-block: 12px; }
+
+  .auth-signup-form { gap: 5px !important; }
+
+  .auth-signup-form .MuiOutlinedInput-root,
+  .auth-signup-form .MuiSelect-select,
+  .auth-signup-form .MuiButton-root {
+    min-height: 40px;
+  }
+
+  .auth-signup-form .MuiOutlinedInput-input {
+    padding-block: 8px;
+  }
+}
+
+/* Compact auth forms so both flows fit common laptop and mobile viewports. */
+.auth-card {
+  padding: clamp(12px, 1.5vw, 18px);
+}
+
+.auth-card .auth-title {
+  margin-bottom: 3px;
+  font-size: clamp(1.3rem, 2.5vw, 1.6rem);
+  line-height: 1.15;
+}

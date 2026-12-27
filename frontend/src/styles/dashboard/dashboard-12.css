@@ -1,0 +1,90 @@
+
+.dashboard-history-table .MuiTableCell-root:first-child {
+  width: 48px;
+  min-width: 48px !important;
+  max-width: 48px;
+  padding-left: 8px !important;
+  padding-right: 8px !important;
+  overflow: visible;
+}
+
+.dashboard-history-table .MuiTableCell-root:nth-child(1) { width: 44px; min-width: 44px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(2) { width: 105px; min-width: 105px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(3) { width: 115px; min-width: 115px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(4) { width: 74px; min-width: 74px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(5) { width: 52px; min-width: 52px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(6) { width: 82px; min-width: 82px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(7) { width: 82px; min-width: 82px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(8) { width: 68px; min-width: 68px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(9) { width: 58px; min-width: 58px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(10) { width: 78px; min-width: 78px; }
+.dashboard-history-table .MuiTableCell-root:nth-child(11) { width: 112px; min-width: 112px; white-space: normal; }
+.dashboard-history-table .MuiTableCell-root:nth-child(12) { width: 112px; min-width: 112px; white-space: normal; }
+.dashboard-history-table .MuiTableCell-root:nth-child(13) {
+  width: 112px;
+  min-width: 112px;
+  padding-left: 6px;
+  padding-right: 6px;
+  overflow: visible;
+}
+
+.dashboard-history-table .MuiIconButton-colorPrimary,
+.dashboard-history-table .MuiIconButton-root[aria-label*="PDF"] {
+  color: #087e8b !important;
+  border: 1px solid #087e8b;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.dashboard-history-table .MuiIconButton-root.Mui-disabled[aria-label*="PDF"] {
+  color: #94a3b8 !important;
+  border-color: #d1d5db !important;
+  background: #f3f4f6 !important;
+  cursor: not-allowed;
+}
+
+.dashboard-history-table .MuiTableHead-root .MuiTableCell-root {
+  font-weight: 750;
+}
+
+.dashboard-history-table-wrap:focus-visible {
+  outline: 2px solid #087e8b;
+  outline-offset: 2px;
+}
+
+.dashboard-study-list-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.dashboard-study-list-table {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+}
+
+.dashboard-study-list-table .MuiTableCell-root {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 10px 12px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  font-size: 0.8rem;
+}
+
+.dashboard-study-list-table .MuiTableHead-root .MuiTableCell-root {
+  font-size: 0.75rem;
+  font-weight: 750;
+}
+
+@media (max-width: 600px) {
+  .dashboard-study-list-table .MuiTableCell-root { padding: 8px 6px; }
+}
+
+@keyframes dashboardFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

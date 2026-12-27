@@ -1,0 +1,75 @@
+
+.dashboard-action-btn.MuiButton-outlined:hover {
+  color: #075e68 !important;
+  border-color: #087e8b !important;
+  background: #f3f8f9 !important;
+}
+
+.dashboard-action-btn.Mui-disabled {
+  color: #71818b !important;
+  background: #e6ebee !important;
+  border-color: #d0d9de !important;
+}
+
+.dashboard-root .MuiTabs-root {
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+
+.dashboard-root .MuiTab-root {
+  min-height: 46px;
+  color: #586873;
+  font-weight: 650;
+}
+
+.dashboard-root .MuiTab-root.Mui-selected {
+  color: #087e8b;
+  font-weight: 800;
+}
+
+.analytics-panel { background: #ffffff; }
+
+.analytics-layout {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 24px;
+}
+
+.analytics-activity-panel,
+.analytics-distribution-panel {
+  min-width: 0;
+  overflow-x: clip;
+}
+
+.analytics-activity-panel { grid-column: 1; }
+.analytics-distribution-panel { grid-column: 2; }
+.analytics-sex-panel,
+.analytics-bar-panel { grid-column: 1 / -1; }
+
+.analytics-panel-heading {
+  flex-wrap: wrap;
+}
+
+.analytics-expand-button {
+  flex-shrink: 0;
+  color: #ffffff !important;
+  background: #1769aa !important;
+}
+
+.analytics-expand-button:hover {
+  background: #12558a !important;
+}
+
+.analytics-close-button.MuiIconButton-root {
+  color: #ffffff;
+  background: #1769aa;
+}
+
+.analytics-close-button.MuiIconButton-root:hover {
+  background: #12558a;
+}
+

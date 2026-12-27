@@ -1,0 +1,68 @@
+.study-results-page .MuiButton-contained.study-primary-action {
+  color: #ffffff;
+  background: #1672b8;
+  font-weight: 600;
+}
+
+.study-results-page .MuiButton-contained.study-primary-action:hover {
+  color: #ffffff;
+  background: #12598f;
+}
+
+.study-results-page .MuiIconButton-root:hover {
+  color: #1672b8;
+  background: #e8f2fb;
+}
+
+.study-results-page .feedback-thrombus:hover {
+  color: #c62828 !important;
+  background: #ffebee !important;
+}
+
+.study-results-page .feedback-nonthrombus:hover {
+  color: #1672b8 !important;
+  background: #e8f2fb !important;
+}
+
+.study-results-page .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline,
+.study-results-page .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #111827;
+}
+
+.study-results-page .MuiInputLabel-root.Mui-focused {
+  color: #111827;
+}
+
+@media (max-width: 600px) {
+  .study-results-page > .MuiStack-root:first-child {
+    align-items: stretch;
+  }
+
+  .study-results-page > .MuiStack-root:first-child .MuiButton {
+    width: 100%;
+  }
+
+  .patient-details-card {
+    width: 100%;
+    flex-basis: auto;
+  }
+}
+
+@media print {
+  .study-results-page button,
+  .study-results-page .MuiAlert-root {
+    display: none !important;
+  }
+
+  .study-results-page {
+    color: #111 !important;
+  }
+
+  .results-overview,
+  .study-video-card,
+  .study-review-card {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #bbb !important;
+  }
+}

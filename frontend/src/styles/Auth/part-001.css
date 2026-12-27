@@ -1,0 +1,95 @@
+/* ===== AUTH PAGE - BASE ===== */
+html:has(.auth-page),
+body:has(.auth-page),
+#root:has(.auth-page) {
+  height: 100%;
+  overflow: hidden;
+}
+
+.auth-page {
+  box-sizing: border-box;
+  height: 100dvh;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  padding: clamp(8px, 1.5vh, 16px) clamp(10px, 2.5vw, 24px);
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+  color: #111827;
+  background-color: #edf4fa;
+  background-image:
+    linear-gradient(rgba(240, 247, 253, 0.12), rgba(240, 247, 253, 0.12)),
+    url('../../assets/body.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.desktop-app .auth-page {
+  min-height: calc(100dvh - 32px);
+  height: calc(100dvh - 32px);
+}
+
+.auth-page::-webkit-scrollbar { display: none; }
+.auth-page::-webkit-scrollbar { width: 0; height: 0; }
+
+/* Keep the artwork visible behind the glass form. */
+.auth-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, rgba(255, 255, 255, 0.18), rgba(233, 243, 252, 0.04));
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ===== AUTH CARD ===== */
+.auth-card {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: min(100%, 420px);
+  max-width: 420px;
+  min-width: 0;
+  margin: auto;
+  padding: clamp(16px, 2.3vw, 24px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.96);
+  outline: 1px solid rgba(32, 111, 163, 0.14);
+  background: rgba(255, 255, 255, 0.58) !important;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow:
+    0 20px 50px rgba(29, 75, 111, 0.2),
+    0 4px 14px rgba(29, 75, 111, 0.1);
+  color: #15334d;
+  animation: authCardIn 560ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.auth-title {
+  margin: 0 0 8px 0;
+  font-weight: 900;
+  font-size: clamp(1.7rem, 3vw, 2rem);
+  letter-spacing: -0.025em;
+  color: #111827;
+}
+
+.auth-card-signup {
+  max-width: 430px;
+  padding: clamp(14px, 1.8vw, 20px);
+  border-radius: 16px;
+}
+
+.auth-card-signup .auth-title {
+  margin-bottom: 4px;
+  font-size: clamp(1.65rem, 3.5vw, 1.95rem);
+}
+
+.auth-card-signup .auth-subtitle {
+  max-width: 44ch;
+  line-height: 1.4;
+}

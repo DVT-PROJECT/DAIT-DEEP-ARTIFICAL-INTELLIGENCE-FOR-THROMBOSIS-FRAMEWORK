@@ -1,0 +1,93 @@
+
+
+.loading-status {
+  flex: 1 1 auto;
+  display: flex;
+  width: 100%;
+  max-width: none;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  margin-top: 0;
+  padding: 4px 0 4px 22px;
+  border-top: 0;
+  border-left: 1px solid rgba(173, 181, 187, 0.3);
+}
+
+.loading-status > .MuiStack-root {
+  min-width: 0;
+}
+
+.loading-spinner.MuiCircularProgress-root {
+  flex: 0 0 auto;
+  color: #d14b59;
+  filter: drop-shadow(0 0 9px rgba(209, 75, 89, 0.3));
+}
+
+.loading-status-title {
+  color: #f0f3f5;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.loading-caption {
+  color: #c5c9cd;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.loading-progress-line { margin-top: 12px; }
+
+.loading-estimate-bar {
+  width: min(370px, 62vw);
+  height: 7px;
+  flex: 1 1 auto;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(173, 181, 187, 0.2) !important;
+}
+
+.loading-estimate-bar .MuiLinearProgress-bar1Determinate {
+  border-radius: inherit;
+  background: linear-gradient(90deg, #8f343e 0%, #d14b59 52%, #e9979e 100%) !important;
+  transition: transform 220ms ease-out;
+}
+
+.loading-percent {
+  min-width: 42px;
+  color: #f0d6d8;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  text-align: right;
+}
+
+.loading-meta { margin-top: 4px; }
+
+.loading-elapsed,
+.loading-estimate-label {
+  color: #9da3a8;
+  font-size: 0.72rem;
+}
+
+@keyframes loaderIntroIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes loaderCardIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .loading-layout { padding: 18px 14px 20px; }
+  .loading-brand-lockup { min-width: 0; width: 100%; max-width: 460px; flex-direction: column; align-items: stretch; gap: 10px; padding: 14px; }
+  .loading-brand-mark { width: 40px; height: 40px; flex-basis: 40px; }
+  .loading-status { gap: 11px; margin-top: 0; padding: 12px 0 0; border-top: 1px solid rgba(173, 181, 187, 0.3); border-left: 0; }
+  .loading-status-title { font-size: 0.94rem; }
+  .loading-caption { font-size: 0.78rem; }
+  .loading-estimate-bar { width: min(270px, 58vw); }
+  .loading-intro-logo { width: 132px; height: 132px; border-radius: 18px; }
+}

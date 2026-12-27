@@ -1,0 +1,86 @@
+
+.dashboard-tabs,
+.dashboard-surface,
+.analytics-panel {
+  border-color: #3c4147;
+  background: linear-gradient(145deg, #282c31, #202328);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.dashboard-surface:hover {
+  border-color: #555b61;
+  background: linear-gradient(145deg, #2b3035, #22262b);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.24), 0 0 15px rgba(190, 196, 201, 0.07);
+}
+
+.dashboard-tabs:hover { background: #25292e; }
+.dashboard-section-title { color: #f0f2f3; }
+.dashboard-section-title::after { background: #d14b59; }
+.dashboard-root .MuiTab-root { color: #afb7bd; }
+.dashboard-root .MuiTab-root.Mui-selected { color: #ee6874; }
+.dashboard-root .MuiTabs-indicator { background-color: #c83e4d; }
+
+.dashboard-action-btn.MuiButton-contained {
+  color: #ffffff !important;
+  background: #bd3948 !important;
+}
+.dashboard-action-btn.MuiButton-contained:hover { background: #9f2e3b !important; }
+.dashboard-action-btn.MuiButton-outlined {
+  color: #e9ecee !important;
+  border-color: #687078 !important;
+  background: rgba(255, 255, 255, 0.02) !important;
+}
+.dashboard-action-btn.MuiButton-outlined:hover {
+  color: #ffffff !important;
+  border-color: #d14b59 !important;
+  background: rgba(189, 57, 72, 0.12) !important;
+}
+.dashboard-action-btn.Mui-disabled {
+  color: #858d93 !important;
+  border-color: #444a50 !important;
+  background: #292d32 !important;
+}
+
+.local-path-panel,
+.dashboard-preview-card,
+.dashboard-results-card,
+.feedback-actions,
+.empty-state { border-color: #41474d; background: #1d2024; }
+.folder-watch-status { color: #ee6874; }
+.dashboard-root .MuiOutlinedInput-notchedOutline { border-color: #50575d; }
+.dashboard-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline { border-color: #969da2; }
+.dashboard-root .Mui-focused .MuiOutlinedInput-notchedOutline { border-color: #d14b59 !important; }
+
+.status-badge-danger { color: #ffb4bb !important; border-color: rgba(225, 90, 103, 0.5); background: rgba(189, 57, 72, 0.17) !important; }
+.status-badge-success { color: #a8dfbe !important; border-color: rgba(85, 167, 123, 0.42); background: rgba(48, 118, 78, 0.17) !important; }
+.video-summary-danger { border-color: rgba(225, 90, 103, 0.55); background: rgba(126, 39, 49, 0.2); }
+.video-summary-success { border-color: rgba(85, 167, 123, 0.5); background: rgba(35, 91, 59, 0.2); }
+.anatomy-reference-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 26px;
+  border: 1px solid #454b51;
+  border-radius: 8px;
+  background: #171a1e;
+}
+
+.anatomy-image-caption {
+  display: block;
+  margin-top: 8px;
+  color: #aeb6bc;
+  line-height: 1.5;
+}
+
+.anatomy-extent-guide {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid #414951;
+  border-left: 3px solid #4c8ed0;
+  border-radius: 7px;
+  background: linear-gradient(130deg, rgba(35, 55, 76, 0.62), rgba(25, 30, 36, 0.82));
+}
+
+.anatomy-extent-guide > .MuiBox-root { flex: 1 1 0; min-width: 0; }
+.anatomy-extent-guide .MuiTypography-subtitle2 { color: #e6eef5; }
+.anatomy-extent-guide .MuiTypography-body2 { margin-top: 4px; color: #b9c5cf; line-height: 1.55; }

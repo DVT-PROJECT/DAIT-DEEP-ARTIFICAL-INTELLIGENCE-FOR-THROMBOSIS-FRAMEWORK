@@ -1,0 +1,7 @@
+
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-intro-page,
+  .loading-brand-lockup,
+  .loading-intro-logo { animation: none; }
+}

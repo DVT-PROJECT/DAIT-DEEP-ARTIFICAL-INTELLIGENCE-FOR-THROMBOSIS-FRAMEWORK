@@ -1,0 +1,88 @@
+
+.anatomy-viewer-key {
+  bottom: 12px;
+  left: 14px;
+  display: flex;
+  gap: 14px;
+  padding: 7px 10px;
+  border: 1px solid rgba(182, 197, 208, 0.18);
+  border-radius: 8px;
+  background: rgba(12, 16, 20, 0.78);
+}
+
+.anatomy-viewer-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.anatomy-viewer-key i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.anatomy-key-vessel { background: #57bed0; }
+.anatomy-key-clot { background: #e74d5b; }
+
+.anatomy-viewer-fallback {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 8px;
+  padding: 24px;
+  color: #f0f2f3;
+  text-align: center;
+  background: rgba(17, 21, 25, 0.94);
+}
+
+.anatomy-viewer-fallback span { color: #b4bcc2; }
+
+.anatomy-pathway {
+  position: relative;
+  padding: 4px 0;
+}
+
+.anatomy-pathway-step {
+  animation: anatomyStepIn 480ms ease-out both;
+}
+
+.anatomy-pathway-step:nth-child(2) { animation-delay: 80ms; }
+.anatomy-pathway-step:nth-child(3) { animation-delay: 160ms; }
+.anatomy-pathway-step:nth-child(4) { animation-delay: 240ms; }
+
+.anatomy-pathway-marker {
+  position: relative;
+  box-shadow: 0 0 0 5px rgba(240, 242, 243, 0.04);
+}
+
+.anatomy-pathway-marker::after {
+  position: absolute;
+  inset: -6px;
+  border: 1px solid var(--zone-color);
+  border-radius: 50%;
+  content: '';
+  opacity: 0;
+  animation: anatomyMarkerPulse 3.2s ease-out infinite;
+}
+
+.anatomy-pathway-step:nth-child(2) .anatomy-pathway-marker::after { animation-delay: 500ms; }
+.anatomy-pathway-step:nth-child(3) .anatomy-pathway-marker::after { animation-delay: 1s; }
+.anatomy-pathway-step:nth-child(4) .anatomy-pathway-marker::after { animation-delay: 1.5s; }
+
+.anatomy-zone {
+  border-top: 3px solid var(--zone-color, #64748b);
+  animation: anatomyStepIn 480ms ease-out both;
+  animation-delay: calc(var(--zone-index, 0) * 70ms);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.anatomy-zone-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}

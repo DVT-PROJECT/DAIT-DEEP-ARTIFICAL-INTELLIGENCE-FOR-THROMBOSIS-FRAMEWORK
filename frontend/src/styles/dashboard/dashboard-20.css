@@ -1,0 +1,87 @@
+
+@media (prefers-reduced-motion: reduce) {
+  .anatomy-reference,
+  .anatomy-pathway-step,
+  .anatomy-pathway-marker::after,
+  .anatomy-zone,
+  .anatomy-pattern-content {
+    animation: none;
+  }
+
+  .anatomy-zone { transition: none; }
+}
+
+.dashboard-root {
+  color: #111827;
+}
+
+.dashboard-root .MuiTypography-root,
+.dashboard-hero .MuiTypography-root {
+  color: #111827 !important;
+}
+
+.dashboard-root .MuiTypography-colorTextSecondary,
+.dashboard-root .MuiFormHelperText-root,
+.dashboard-root .MuiInputLabel-root,
+.dashboard-hero .MuiTypography-body2 {
+  color: #475569 !important;
+}
+
+.dashboard-hero .MuiTypography-body2 {
+  opacity: 1;
+}
+
+.dashboard-root .dashboard-tabs,
+.dashboard-root .dashboard-surface,
+.dashboard-root .analytics-panel {
+  border-color: #d7e1e8 !important;
+  background: #ffffff !important;
+  box-shadow: 0 6px 20px rgba(31, 48, 58, 0.08);
+}
+
+.dashboard-root .dashboard-surface:hover {
+  border-color: #b8cad7 !important;
+  background: #ffffff !important;
+  box-shadow: 0 8px 24px rgba(31, 48, 58, 0.12);
+}
+
+.dashboard-root .MuiTab-root {
+  color: #475569;
+}
+
+.dashboard-root .MuiTab-root {
+  border-radius: 6px;
+}
+
+.dashboard-root .MuiTab-root.Mui-selected {
+  color: #111827 !important;
+  background-color: #e8eef3;
+}
+
+.dashboard-root .MuiTabs-indicator {
+  background-color: #087e8b;
+}
+
+.dashboard-root .MuiInputBase-input {
+  color: #111827 !important;
+}
+
+.dashboard-root .MuiOutlinedInput-notchedOutline {
+  border-color: #b8cbd9;
+}
+
+.dashboard-root .MuiTableCell-root {
+  color: #111827;
+  border-color: #e2e8f0;
+}
+
+.dashboard-root .local-path-panel,
+.dashboard-root .dashboard-preview-card,
+.dashboard-root .dashboard-results-card,
+.dashboard-root .feedback-actions,
+.dashboard-root .empty-state,
+.dashboard-root .analytics-chart-canvas {
+  border-color: #d7e1e8;
+  background: #ffffff;
+  color: #111827;
+}

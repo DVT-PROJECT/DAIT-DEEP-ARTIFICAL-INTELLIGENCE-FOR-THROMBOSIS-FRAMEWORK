@@ -1,0 +1,91 @@
+
+
+.dashboard-section-title::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin-top: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  box-shadow: 0 0 8px var(--accent);
+}
+
+/* Buttons */
+.dashboard-action-btn {
+  transition: all 180ms ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--glow);
+  background: var(--accent-bg);
+  color: var(--accent-hover);
+}
+
+/* Cards */
+.dashboard-preview-card,
+.dashboard-results-card {
+  transition: all 220ms ease;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+}
+
+.dashboard-preview-card:hover,
+.dashboard-results-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: var(--glow-shadow), 0 20px 40px -10px rgba(0, 0, 0, 0.7);
+  border-color: var(--accent);
+}
+
+/* Table */
+.dashboard-history-table .MuiTableBody-root .MuiTableRow-root:hover {
+  background-color: rgba(103, 232, 249, 0.08);
+}
+
+/* Animations */
+@keyframes dashboardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 15px rgba(103, 232, 249, 0.4); }
+  50% { box-shadow: 0 0 30px rgba(103, 232, 249, 0.7); }
+}
+
+/* Enhanced Root Container */
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+  animation: fadeInPage 700ms ease-out;
+}
+
+@keyframes fadeInPage {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Typography */
+h1 {
+  font-size: 52px;
+  letter-spacing: -2px;
+  font-weight: 700;
+  color: var(--text-h);
+  text-shadow: 0 0 20px rgba(103, 232, 249, 0.3);
+}

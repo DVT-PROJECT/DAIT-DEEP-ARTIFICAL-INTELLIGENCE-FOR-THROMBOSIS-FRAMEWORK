@@ -1,0 +1,40 @@
+
+
+.desktop-app {
+  height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body {
+  overflow-x: hidden;
+  background:
+    linear-gradient(rgba(205, 211, 216, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(205, 211, 216, 0.025) 1px, transparent 1px),
+    linear-gradient(145deg, #292d32 0%, #191c20 48%, #101215 100%);
+  background-size: 42px 42px, 42px 42px, auto;
+  color: var(--dait-text);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  color: #ffffff;
+  background: #bd3948;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

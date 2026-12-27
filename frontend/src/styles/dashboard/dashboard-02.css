@@ -1,0 +1,83 @@
+
+.folder-picker-dialog .MuiDialogTitle-root {
+  font-weight: 900 !important;
+  font-size: 1.25rem !important;
+  color: #111827 !important;
+  border-bottom: 1px solid #e2e8f0;
+  background: #ffffff !important;
+}
+
+.folder-picker-dialog .MuiTypography-body2,
+.folder-picker-dialog .MuiTypography-caption,
+.folder-picker-dialog .MuiInputLabel-root,
+.folder-picker-dialog .MuiOutlinedInput-input,
+.folder-picker-dialog .local-file-name,
+.folder-picker-dialog .local-file-type {
+  color: #111827 !important;
+  -webkit-text-fill-color: #111827 !important;
+  font-size: 0.875rem !important;
+  opacity: 1 !important;
+}
+
+.folder-picker-dialog .MuiTypography-caption {
+  color: #475569 !important;
+  -webkit-text-fill-color: #475569 !important;
+}
+
+.folder-picker-dialog .MuiButton-root {
+  min-height: 36px !important;
+  border-radius: 7px !important;
+  font-size: 0.875rem !important;
+  font-weight: 800 !important;
+  white-space: nowrap;
+  text-transform: none !important;
+}
+
+.folder-picker-dialog .dashboard-action-btn.MuiButton-contained,
+.folder-picker-dialog .MuiButton-contained {
+  color: #ffffff !important;
+  background: #087e8b !important;
+  border: 1px solid #087e8b !important;
+  box-shadow: none !important;
+}
+
+.folder-picker-dialog .dashboard-action-btn.MuiButton-contained:hover,
+.folder-picker-dialog .MuiButton-contained:hover {
+  color: #ffffff !important;
+  background: #066a75 !important;
+  border-color: #066a75 !important;
+}
+
+.folder-picker-dialog .dashboard-action-btn.MuiButton-outlined,
+.folder-picker-dialog .MuiButton-outlined {
+  color: #087e8b !important;
+  background: #ffffff !important;
+  border: 1px solid #087e8b !important;
+  box-shadow: none !important;
+}
+
+.folder-picker-dialog .MuiDialogContent-root {
+  background: #ffffff !important;
+  overflow-x: hidden !important;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.folder-picker-dialog .MuiDialogContent-root::-webkit-scrollbar,
+.folder-picker-dialog .MuiDialog-paper::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.folder-picker-dialog .MuiTextField-root {
+  background: #ffffff !important;
+}
+
+.folder-picker-dialog .MuiOutlinedInput-root,
+.folder-picker-dialog .MuiOutlinedInput-input {
+  background: #ffffff !important;
+  color: #111827 !important;
+  -webkit-text-fill-color: #111827 !important;
+}

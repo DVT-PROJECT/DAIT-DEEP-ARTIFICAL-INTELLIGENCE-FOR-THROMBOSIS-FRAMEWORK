@@ -1,0 +1,56 @@
+{
+  "name": "dait-vascu-ai-desktop",
+  "version": "1.0.0",
+  "description": "DAIT desktop application",
+  "author": {
+    "name": "DAIT"
+  },
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:windows": "npm run prepare:desktop && electron-builder --win nsis portable && node scripts/finalize-windows.cjs",
+    "dist:linux": "npm run prepare:desktop && electron-builder --linux AppImage",
+    "prepare:desktop": "npm run clean:backend && npm run build:frontend && npm run build:backend",
+    "prepare:windows": "npm run prepare:desktop",
+    "clean:backend": "node scripts/clean-backend.cjs",
+    "build:frontend": "npm --prefix ../frontend run build",
+    "build:backend": "node scripts/build-backend.cjs"
+  },
+  "devDependencies": {
+    "electron": "^39.1.2",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.dait.clinical",
+    "productName": "DAIT",
+    "asar": true,
+    "files": ["main.cjs", "preload.cjs"],
+    "directories": {
+      "output": "build/output"
+    },
+    "extraResources": [
+      { "from": "../frontend/dist", "to": "frontend" },
+      { "from": "backend-dist", "to": "backend" },
+      { "from": "../model/thrombus_model.onnx", "to": "model/thrombus_model.onnx" },
+      { "from": "build/DAIT-VASCU-AI.ico", "to": "icon/DAIT-VASCU-AI.ico" }
+    ],
+    "artifactName": "DAIT-Setup-${version}.${ext}",
+    "win": { "target": ["nsis", "portable"], "icon": "build/DAIT-VASCU-AI.ico" },
+    "linux": {
+      "target": ["AppImage"],
+      "artifactName": "DAIT-${version}.${ext}",
+      "icon": "../linux"
+    },
+    "portable": { "artifactName": "DAIT-Portable-${version}.${ext}" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": false,
+      "shortcutName": "DAIT",
+      "installerIcon": "build/DAIT-VASCU-AI.ico",
+      "uninstallerIcon": "build/DAIT-VASCU-AI.ico",
+      "installerHeaderIcon": "build/DAIT-VASCU-AI.ico"
+    }
+  }
+}

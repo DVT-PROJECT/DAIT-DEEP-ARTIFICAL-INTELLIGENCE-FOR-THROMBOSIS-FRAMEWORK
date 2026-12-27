@@ -1,0 +1,88 @@
+
+.dashboard-root .MuiInputBase-input::placeholder {
+  color: #687983;
+  opacity: 1;
+}
+
+.dashboard-section-title {
+  position: relative;
+  color: #1d2a33;
+  margin-bottom: 16px;
+}
+
+.dashboard-section-title::after {
+  content: '';
+  display: block;
+  width: 42px;
+  height: 3px;
+  margin-top: 8px;
+  border-radius: 3px;
+  background: #087e8b;
+}
+
+.form-field-label {
+  color: #e7eaec !important;
+  font-size: 0.9rem !important;
+  font-weight: 750 !important;
+  line-height: 1.35 !important;
+}
+
+.patient-details-label {
+  display: flex;
+  align-items: flex-end;
+  min-height: 1.35em;
+  font-size: 0.8rem !important;
+  white-space: nowrap;
+}
+
+.patient-details-panel {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.patient-details-panel .patient-details-fields-grid {
+  width: 100%;
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.patient-details-panel .MuiGrid-item,
+.patient-details-panel .MuiStack-root,
+.patient-details-panel .MuiFormControl-root {
+  min-width: 0;
+}
+
+.patient-details-panel .patient-measurement-value {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+}
+
+.patient-details-panel .patient-measurement-unit {
+  flex: 0 0 84px;
+  min-width: 84px;
+}
+
+.patient-details-panel .MuiInputBase-root:not(.MuiInputBase-multiline) {
+  min-height: 36px;
+}
+
+.patient-details-panel .MuiInputBase-root.MuiInputBase-multiline {
+  min-height: 88px;
+}
+
+.patient-details-panel .MuiOutlinedInput-input,
+.patient-details-panel .MuiSelect-select {
+  padding: 6px 10px;
+  font-size: 0.8rem;
+}
+
+.patient-details-panel .MuiFormHelperText-root {
+  min-height: 0;
+  margin-top: 2px;
+  font-size: 0.68rem;
+  line-height: 1.15;
+}

@@ -1,0 +1,93 @@
+
+.local-file-browser {
+  max-height: 320px;
+  margin-top: 12px;
+  overflow: auto;
+  border: 1px solid #d7dfe3;
+  border-radius: 8px;
+  background: #ffffff;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.local-file-browser::-webkit-scrollbar { display: none; }
+
+.local-file-row {
+  min-height: 42px;
+  padding: 3px 10px;
+  border-bottom: 1px solid #edf0f2;
+}
+
+.local-file-row:last-child { border-bottom: 0; }
+
+.local-file-row:hover { background: #f7f9fa; }
+
+.folder-picker-dialog .local-file-row.local-file-row--supported:hover { background: #ecfdf5 !important; }
+.folder-picker-dialog .local-file-row.local-file-row--supported .local-file-type { color: #15803d !important; }
+.folder-picker-dialog .local-file-row.local-file-row--unsupported,
+.folder-picker-dialog .local-file-row.local-file-row--unsupported .local-file-name,
+.folder-picker-dialog .local-file-row.local-file-row--unsupported .local-file-type { color: #b42318 !important; }
+.folder-picker-dialog .local-file-row.local-file-row--unsupported:hover { background: #fef2f2 !important; }
+
+.local-file-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.local-file-type {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.image-queue,
+.completed-image-sets {
+  margin-top: 16px;
+}
+
+.image-queue .MuiChip-root {
+  max-width: min(100%, 280px);
+  min-height: 34px;
+  border: 1px solid #555c62;
+  background: #292d32;
+  color: #e7eaec;
+}
+
+.image-queue .MuiChip-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.completed-image-sets .MuiButton-root {
+  min-height: 40px;
+  border-color: #676f75;
+  color: #f0f2f3;
+}
+
+.completed-image-sets .MuiButton-root:hover {
+  border-color: #df6973;
+  background: rgba(223, 105, 115, 0.1);
+}
+
+.dashboard-preview-card,
+.dashboard-results-card {
+  border: 1px solid #d7dfe3;
+  border-radius: 8px;
+  background: #f7f9fa;
+}
+
+.empty-state {
+  min-height: 180px;
+  border: 1px dashed #c5d0d5;
+  border-radius: 8px;
+  background: #f8fafb;
+}
+
+.dashboard-results-card .MuiChip-root,
+.result-image-card .MuiChip-root {
+  font-weight: 750;
+  border-radius: 6px;
+}

@@ -1,0 +1,64 @@
+
+.analytics-filter-bar .MuiButton-contained {
+  color: #ffffff !important;
+  background: #1769aa !important;
+}
+
+.analytics-filter-bar .MuiButton-contained:hover {
+  background: #12558a !important;
+}
+
+.analytics-filter-bar .MuiButton-contained.Mui-disabled {
+  color: #334155 !important;
+  background: #e2e8f0 !important;
+}
+
+.analytics-filter-bar {
+  flex-wrap: wrap;
+}
+
+.analytics-filter-bar .MuiFormControl-root {
+  max-width: 100%;
+}
+
+.analytics-chart-canvas {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden !important;
+}
+
+.analytics-chart-canvas .recharts-responsive-container {
+  max-width: 100% !important;
+}
+
+.local-path-panel {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border: 1px solid #d7dfe3;
+  border-radius: 8px;
+  background: #f6f8f9;
+}
+
+.folder-watch-status {
+  display: block;
+  margin-top: 10px;
+  color: #087e8b;
+  font-weight: 700;
+}
+
+.folder-frame-list {
+  margin-top: 12px;
+}
+
+.folder-frame-list .MuiChip-root {
+  max-width: min(100%, 230px);
+  border: 1px solid #c8d1d6;
+  background: #ffffff;
+  color: #34444e;
+}
+
+.folder-frame-list .MuiChip-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

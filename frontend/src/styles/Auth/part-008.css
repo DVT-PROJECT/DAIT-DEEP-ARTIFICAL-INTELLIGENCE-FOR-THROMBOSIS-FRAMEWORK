@@ -1,0 +1,89 @@
+
+
+.auth-card .auth-subtitle {
+  margin-top: 3px;
+  font-size: 0.82rem;
+  line-height: 1.25;
+}
+
+.auth-login-form {
+  gap: 8px !important;
+}
+
+.auth-signup-form {
+  gap: 5px !important;
+}
+
+.auth-card .MuiOutlinedInput-root {
+  min-height: 40px;
+}
+
+.auth-card .MuiOutlinedInput-input,
+.auth-card .MuiInputBase-input,
+.auth-card input {
+  font-size: 0.88rem;
+}
+
+.auth-card .MuiInputLabel-root,
+.auth-card .MuiInputAdornment-root .MuiTypography-root {
+  font-size: 0.84rem;
+}
+
+.auth-card .MuiFormHelperText-root {
+  font-size: 0.68rem;
+  line-height: 1.15;
+}
+
+.auth-card .auth-validation-alert {
+  align-items: center;
+  padding: 1px 8px;
+}
+
+.auth-card .auth-validation-alert .MuiAlert-icon {
+  margin-right: 6px;
+  padding: 2px 0;
+  font-size: 1rem;
+}
+
+.auth-card .auth-validation-alert .MuiAlert-message {
+  padding: 2px 0;
+  font-size: 0.72rem;
+  line-height: 1.15;
+}
+
+.auth-card .MuiButton-root {
+  min-height: 40px;
+  font-size: 0.9rem;
+}
+
+.auth-card-signup {
+  padding: 12px;
+}
+
+.auth-card-signup .auth-title {
+  font-size: clamp(1.3rem, 2.5vw, 1.55rem);
+}
+
+.auth-card-signup .auth-signup-form .MuiButton-root {
+  min-height: 38px;
+  padding-block: 5px;
+  font-size: 0.9rem !important;
+}
+
+@media (max-height: 560px) {
+  .auth-card-signup {
+    padding-block: 8px;
+  }
+
+  .auth-signup-form {
+    gap: 4px !important;
+  }
+
+  .auth-signup-form .MuiOutlinedInput-root {
+    min-height: 38px;
+  }
+
+  .auth-card-signup .auth-signup-form .MuiButton-root {
+    min-height: 36px;
+  }
+}

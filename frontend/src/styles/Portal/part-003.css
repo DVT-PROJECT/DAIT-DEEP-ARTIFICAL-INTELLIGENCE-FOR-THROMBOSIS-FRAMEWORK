@@ -1,0 +1,48 @@
+
+
+.portal-signup-button.MuiButton-outlined:hover {
+  color: #10558f;
+  border-color: #1768ad;
+  background: #ffffff;
+  box-shadow: 0 5px 14px rgba(18, 74, 124, 0.18), 0 0 10px rgba(45, 136, 204, 0.22);
+  transform: translateY(-2px);
+}
+
+.portal-access-note {
+  display: block;
+  margin-top: 14px !important;
+  color: #38536b;
+  font-size: 0.82rem !important;
+}
+
+@media (max-width: 760px) {
+  .portal-header {
+    width: min(300px, calc(100vw - 48px));
+    min-height: 44px;
+    margin-left: 24px;
+  }
+  .portal-main {
+    width: min(300px, calc(100vw - 48px));
+    gap: 12px;
+    padding-block: 12px 24px;
+    justify-content: flex-start;
+    margin-left: 24px;
+  }
+  .portal-page { background-position: left center; }
+  .portal-logo-frame { width: min(136px, 42vw); }
+  .portal-title { margin-top: 8px !important; font-size: clamp(1.8rem, 7vw, 2rem) !important; }
+  .portal-description { margin-top: 8px !important; font-size: 0.9rem !important; line-height: 1.55 !important; }
+  .portal-actions { width: auto; flex-direction: row !important; flex-wrap: wrap; margin-top: 14px; }
+  .portal-actions .MuiButton-root { width: auto; }
+  .portal-access-note { margin-top: 10px !important; }
+}
+
+@media (max-width: 380px) {
+  .portal-title { font-size: 2.05rem !important; }
+  .portal-description { font-size: 0.9rem !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portal-logo-stage { transform: none; transition: none; }
+  .portal-logo-frame { transform: none; transition: none; }
+}

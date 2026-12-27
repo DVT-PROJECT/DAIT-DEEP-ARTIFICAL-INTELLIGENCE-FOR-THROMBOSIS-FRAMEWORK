@@ -1,0 +1,93 @@
+
+.auth-card .MuiOutlinedInput-root {
+  background-color: rgba(245, 250, 254, 0.66) !important;
+  border-radius: 9px;
+  min-height: 44px;
+  transition: box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.auth-card .MuiOutlinedInput-input,
+.auth-card .MuiInputBase-input,
+.auth-card input,
+.auth-card textarea {
+  color: #111827 !important;
+  -webkit-text-fill-color: #111827 !important;
+  caret-color: #176da6 !important;
+  opacity: 1 !important;
+}
+
+.auth-card .MuiInputBase-input::placeholder,
+.auth-card input::placeholder,
+.auth-card textarea::placeholder {
+  color: #596675 !important;
+  -webkit-text-fill-color: #596675 !important;
+  opacity: 1 !important;
+}
+
+.auth-card .MuiInputLabel-root,
+.auth-card .MuiInputLabel-root.Mui-focused,
+.auth-card .MuiInputLabel-root.MuiFormLabel-filled {
+  color: #374151 !important;
+}
+
+.auth-card .MuiOutlinedInput-notchedOutline {
+  border-color: #b8cbd9 !important;
+}
+
+.auth-card .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #6ea3c6 !important;
+}
+
+.auth-card .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #1685c4 !important;
+  border-width: 2px !important;
+}
+
+.auth-card .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 3px rgba(22, 133, 196, 0.12);
+}
+
+/* Error state */
+.auth-card .Mui-error .MuiOutlinedInput-notchedOutline {
+  border-color: #e64b5d !important;
+}
+
+.auth-card .MuiFormHelperText-root.Mui-error {
+  color: #c33b4c !important;
+}
+
+.auth-card .MuiFormHelperText-root {
+  min-height: 0;
+  margin: 2px 2px 0;
+  line-height: 1.25;
+}
+
+/* Select & adornments */
+.auth-card .MuiSelect-select {
+  color: #111827 !important;
+}
+
+.auth-card .MuiSelect-nativeInput {
+  opacity: 0 !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  background-color: transparent !important;
+}
+
+.auth-card .MuiSelect-select.MuiSelect-outlined {
+  background-color: rgba(255, 255, 255, 0.78);
+}
+
+.auth-card .MuiSelect-icon {
+  color: #58748a;
+}
+
+.auth-card .MuiInputAdornment-root .MuiTypography-root {
+  color: #111827;
+}
+
+.auth-card .MuiIconButton-root {
+  color: #374151 !important;
+}
+
+/* Autofill fix */

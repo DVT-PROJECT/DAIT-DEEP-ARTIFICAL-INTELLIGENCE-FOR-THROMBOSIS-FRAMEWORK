@@ -1,0 +1,90 @@
+
+.anatomy-compression-controls button {
+  min-height: 36px;
+  padding: 7px 11px;
+  border: 1px solid #626b72;
+  border-radius: 7px;
+  background: #25292e;
+  color: #e7eaec;
+  cursor: pointer;
+  font: inherit;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.anatomy-compression-controls button:hover,
+.anatomy-compression-controls button:focus-visible {
+  border-color: #df6973;
+  outline: 2px solid rgba(223, 105, 115, 0.2);
+  outline-offset: 1px;
+}
+
+.anatomy-compression-controls button.is-selected {
+  border-color: #df6973;
+  background: rgba(189, 57, 72, 0.22);
+  color: #fff;
+}
+
+.anatomy-motion-note {
+  flex: 1 1 100%;
+  color: #aeb6bc;
+  font-size: 0.76rem;
+}
+
+.pocus-learning-card .dashboard-section-title { margin-bottom: 18px; }
+
+.pocus-learning-step {
+  display: flex;
+  min-height: 100%;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #41474d;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #25292e, #1d2024);
+}
+
+.pocus-learning-step > span {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  place-items: center;
+  border: 1px solid #d14b59;
+  border-radius: 50%;
+  color: #f2a0a6;
+  font-size: 0.8rem;
+  font-weight: 850;
+}
+
+.pocus-learning-step .MuiTypography-body2 {
+  margin-top: 5px;
+  line-height: 1.55;
+}
+
+.anatomy-reference-link {
+  color: #f08a93;
+  font-weight: 700;
+  text-decoration-color: rgba(240, 138, 147, 0.5);
+}
+
+.anatomy-reference-link:hover { color: #ffc1c6; }
+
+@keyframes anatomyContentIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes anatomyStepIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .anatomy-viewer { height: 320px; }
+  .anatomy-viewer-key { left: 8px; bottom: 8px; flex-direction: column; gap: 5px; }
+  .anatomy-viewer-hint { top: 8px; right: 8px; font-size: 0.68rem; }
+}
+
+@keyframes anatomyMarkerPulse {
+  0% { opacity: 0.65; transform: scale(0.82); }
+  75%, 100% { opacity: 0; transform: scale(1.55); }
+}
